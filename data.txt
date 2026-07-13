@@ -1,6 +1,2 @@
-Fitur CRUD Inventori Barang
-
-- Tambah Barang
-- Lihat Barang
-- Ubah Barang
-- Hapus Barang
+Data Inventori Barang
+Versi dari branch konflik
