@@ -1,1 +1,6 @@
-Pencarian Barang
+Fitur Pencarian Inventori Barang
+
+Cari berdasarkan:
+- Kode Barang
+- Nama Barang
+- Kategori Barang
