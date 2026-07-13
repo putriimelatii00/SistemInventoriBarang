@@ -1,2 +1,2 @@
 Data Inventori Barang
-Versi dari branch develop
+Versi akhir setelah merge conflict diselesaikan
