@@ -1,1 +1,4 @@
 Login Inventori
+
+Username : admin
+Password : admin 123
