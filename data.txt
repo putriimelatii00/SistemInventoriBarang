@@ -1,1 +1,6 @@
-Data Barang
+Fitur CRUD Inventori Barang
+
+- Tambah Barang
+- Lihat Barang
+- Ubah Barang
+- Hapus Barang
